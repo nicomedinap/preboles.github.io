@@ -4,7 +4,49 @@ Préboles: Predictor de arreboles
 
 <img src="https://raw.githubusercontent.com/nicomedinap/nicomedinap.github.io/refs/heads/master/imagenes/preboles.png" alt="Description" width="330" height="200" >
 
+Préboles es un visualizador de información meteorológico que estima, mediante un modelo físico semiempírico, qué tan favorables son las condiciones para un arrebol al amanecer o al atardecer, considerando el camino óptico de la luz desde el Sol hasta el observador. Le dices una coordenadas 
+
+Prueba un demo del **modelo Local** en el siguiente link: [preboles.github.io](https://preboles.github.io){:target="_blank"}
+
+Si quieres saber más, la documentación sigue:
+
 ---
+
+## 0. Introducción
+
+#### 0.1 ¿Qué es el arrebol?
+#### 0.2 Qué calcula el modelo, y qué no
+#### 0.3 La eterna pregunta: ¿Para qué podria servir? 
+
+---
+
+## 1. Visualizador de datos
+
+#### 1.1 Los datos: el perfil meteorológico
+#### 1.2 Características de la plataforma 
+#### 1.3 El acimut solar
+#### 1.4 Capas de nubes, topografía y curvatura de la Tierra
+
+---
+
+## 2. Modelo óptico
+
+#### 2.1 Los rayos: refracción y bloqueo por el terreno
+#### 2.2 Lo que pierde la luz en el camino: nubes y atmósfera
+#### 2.3 Lo que aporta cada nube: emisión, dispersión, filtro de color y contribución de cada celda
+#### 2.4 Sumar sobre los ángulos de visión
+#### 2.5 De la intensidad al índice Q
+#### 2.6 Mirando el color rojo
+---
+
+## 3. Clasificación
+
+#### 3.1 Un arrebol es un episodio: Q(α)
+#### 3.2 Modelo local y modelo óptico, o cómo usar la diferencia como diagnóstico
+
+---
+
+
 
 En la pandemia del 2020 aprendí a leer las nubes. Basta con tener tiempo e interés, la verdad. Cualquiera puede hacerlo. Y en ese episodio, tuve tiempo de sobra para mirar el cielo, y no tan lejos esta vez. Ayuda, sin embargo, estar en un lugar donde el clima sea propicio para la ocurrencia de este fenómeno físico: esa es la verdadera suerte. Ahí estaba yo entonces, en Valparaíso, encerrado por la pandemia. Luego de generar un interés geniuno, bastó un par de diás para notar patrones en las nubes, y bastaron un par de meses para que las primeras predicciones empezaran a cumplirse de forma esporádica. 
 
